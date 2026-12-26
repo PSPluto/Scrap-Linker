@@ -98,7 +98,7 @@ public class ClearDirector : MonoBehaviour
 
             c.a = 1f;
             clearText.color = c;
-            Time.timeScale = 0f;
+            Time.timeScale = 0.5f;
         }
 
         // 数秒待機

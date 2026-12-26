@@ -8996,6 +8996,10 @@ PrefabInstance:
       propertyPath: m_LocalPosition.z
       value: -0.35
       objectReference: {fileID: 0}
+    - target: {fileID: 2216013850361183290, guid: 8668442fb1baf3f4a93fd3706eda0be6, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3105817304276991423, guid: 8668442fb1baf3f4a93fd3706eda0be6, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 2147483647
@@ -11483,7 +11487,7 @@ MonoBehaviour:
   m_OverrideVoxelSize: 0
   m_VoxelSize: 0.16666667
   m_MinRegionArea: 2
-  m_NavMeshData: {fileID: 23800000, guid: 29d6b2361c38d5b4f90ccdcd2f898e99, type: 2}
+  m_NavMeshData: {fileID: 23800000, guid: a634f52fe39da66428d416109cc02744, type: 2}
   m_BuildHeightMesh: 0
 --- !u!4 &1191875035
 Transform:
@@ -15256,6 +15260,7 @@ GameObject:
   - component: {fileID: 1660289685}
   - component: {fileID: 1660289687}
   - component: {fileID: 1660289686}
+  - component: {fileID: 1660289688}
   m_Layer: 5
   m_Name: Panel
   m_TagString: Untagged
@@ -15317,6 +15322,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1660289684}
   m_CullTransparentMesh: 1
+--- !u!114 &1660289688
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1660289684}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c9d2b066fe21d74abc23c826c218ea4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
 --- !u!1001 &1661407674
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -16123,15 +16140,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: cbe0119bfe47f414d9ce04b0bd4553fd, type: 3}
       propertyPath: m_LocalScale.x
-      value: 200
+      value: 300
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: cbe0119bfe47f414d9ce04b0bd4553fd, type: 3}
       propertyPath: m_LocalScale.y
-      value: 200
+      value: 300
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: cbe0119bfe47f414d9ce04b0bd4553fd, type: 3}
       propertyPath: m_LocalScale.z
-      value: 200
+      value: 300
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: cbe0119bfe47f414d9ce04b0bd4553fd, type: 3}
       propertyPath: m_LocalPosition.x
@@ -18191,7 +18208,7 @@ MonoBehaviour:
   clearSE: {fileID: 8300000, guid: 475a3c9a1c60bbf45ad6bfb534450e17, type: 3}
   clearText: {fileID: 1724739302}
   timeText: {fileID: 470903334}
-  waitSeconds: 20
+  waitSeconds: 3
   fadeDuration: 0.3
 --- !u!4 &1925350906
 Transform:
