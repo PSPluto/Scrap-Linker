@@ -105,6 +105,8 @@ public class ClearDirector : MonoBehaviour
         yield return new WaitForSeconds(waitSeconds);
 
         // シーン再読み込み
+        Time.timeScale = 1f;
+        GameManager.ChangeGameState(GameManager.GameState.Title);
         Scene currentScene = SceneManager.GetActiveScene();
         SceneManager.LoadScene(currentScene.name);
     }

@@ -38,7 +38,9 @@ public class ScoreManager : MonoBehaviour
 
     public void StartCount()
     {
-        if (timeCountCoroutine != null)
+        if (timeCountCoroutine != null ||
+            GameManager.gameState == GameManager.GameState.GameOver ||
+            GameManager.gameState == GameManager.GameState.Clear)
         {
             return;
         }
